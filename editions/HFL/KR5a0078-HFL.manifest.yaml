@@ -1,0 +1,172 @@
+canonical_identifier: bkk:krp/KR5a0078/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0078/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上三洞神咒
+  date: '2015-08-28 23:35:41.683171'
+  source:
+    repository: kanripo
+    path: KR5a0078
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0078_000-HFL.yaml, hash: 'sha256:c9a8841552cedcd4ee1d89d6369c23d2c15285a77f08a5577b9a789d0e535d45'}
+  - {seq: 1, filename: KR5a0078_001-HFL.yaml, hash: 'sha256:43c665f5e296aab4b4d673534c7c7a9d917ab56b6c5d4ba4d90a4f9070409348'}
+  - {seq: 2, filename: KR5a0078_002-HFL.yaml, hash: 'sha256:578cf15ed1571b698707828d6d5a3d981b084712298c1537920f5dedd12f2abe'}
+  - {seq: 3, filename: KR5a0078_003-HFL.yaml, hash: 'sha256:f53807b0a172791918442785958fe017fb91accedef3f99ea82e20cd174c4a44'}
+  - {seq: 4, filename: KR5a0078_004-HFL.yaml, hash: 'sha256:cd9467f24801490a12b1916d8d5c9d22a00f32a6f1a05c88c2d431fcbefdb3f6'}
+  - {seq: 5, filename: KR5a0078_005-HFL.yaml, hash: 'sha256:55b3a325781f3a61a04ccb5928730b3bd6a5d87a7857fecc52ba631f73ae7566'}
+  - {seq: 6, filename: KR5a0078_006-HFL.yaml, hash: 'sha256:51772fb47abd38caedb9eb52dfcb6cdf32a2dd10f39ab6c131ed5ae4886ef548'}
+  - {seq: 7, filename: KR5a0078_007-HFL.yaml, hash: 'sha256:896bb98b9c4bb98bf0fa45399248a331f32a655a7c9ad85d5611734ab500580e'}
+  - {seq: 8, filename: KR5a0078_008-HFL.yaml, hash: 'sha256:68871f38540e3bb32ad54097f2828e7c7d156d3b776c4e244fc95aa0dae8b59e'}
+  - {seq: 9, filename: KR5a0078_009-HFL.yaml, hash: 'sha256:e493943d02c5ed54be295b287d6b2172f44c1a6bec82306630d9bd651fc4fef4'}
+  - {seq: 10, filename: KR5a0078_010-HFL.yaml, hash: 'sha256:19fd962bab593757556a4dd8b596eea36caeec6271ccf5721797eac18973efc6'}
+  - {seq: 11, filename: KR5a0078_011-HFL.yaml, hash: 'sha256:cfc678d461f564ab0df039063ee52f26db5b839e51c9d40f0d38633c21ec832c'}
+  - {seq: 12, filename: KR5a0078_012-HFL.yaml, hash: 'sha256:aa5aa3a56eea4b7e5f031c36a8734b2a69feac96a5568ec7f23fba5a84ea8e74'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5a0078_001-HFL.markers.yaml, hash: 'sha256:5aa1df27b03734e597ee0d0ab412f3ed7725fa93e8abfacd0b1649cd5332d387'}
+  - {seq: 2, role: markers, filename: assets/KR5a0078_002-HFL.markers.yaml, hash: 'sha256:36f045db8ce22e2b3bebc1aced7e5b781bcc8185f3fa75d7196d27a6dd3f9e08'}
+  - {seq: 3, role: markers, filename: assets/KR5a0078_003-HFL.markers.yaml, hash: 'sha256:cc757b1df76e0b958ef3b6c7a8667a1b235692b523b0a9495aad97ff3793d92b'}
+  - {seq: 4, role: markers, filename: assets/KR5a0078_004-HFL.markers.yaml, hash: 'sha256:05e2005bd6c62daf6a1c55354dc87afdadc967285fac8489326bc6367c5755f4'}
+  - {seq: 5, role: markers, filename: assets/KR5a0078_005-HFL.markers.yaml, hash: 'sha256:4b0e71d7df260b71adaf205a584f265344e6c44937967cf7ef7719babcb109f9'}
+  - {seq: 6, role: markers, filename: assets/KR5a0078_006-HFL.markers.yaml, hash: 'sha256:f0ee3643e4254a392118a74cfcbdec44d69f0c46ffc801ede071d0ae2aa9ef70'}
+  - {seq: 7, role: markers, filename: assets/KR5a0078_007-HFL.markers.yaml, hash: 'sha256:d31bbf17f15894b19e4211dd440bacd7a05958186e93ab7b61ae1b11eda76c33'}
+  - {seq: 8, role: markers, filename: assets/KR5a0078_008-HFL.markers.yaml, hash: 'sha256:a724eb2d9125b2ee5bad199700775bf58633560774221a4a35636600676daa66'}
+  - {seq: 9, role: markers, filename: assets/KR5a0078_009-HFL.markers.yaml, hash: 'sha256:30c641dcc30169584263b99986aaa63efcea409efd299b83e196a8b8ed59ae6a'}
+  - {seq: 10, role: markers, filename: assets/KR5a0078_010-HFL.markers.yaml, hash: 'sha256:8649b19a551ab68b1f58f01105998388d6ba335f47952661743ebb65371ddd78'}
+  - {seq: 11, role: markers, filename: assets/KR5a0078_011-HFL.markers.yaml, hash: 'sha256:719785a7df1b1f6ec535b1b6f0b3daac617129610b30464b37b4542cf34067c8'}
+  - {seq: 12, role: markers, filename: assets/KR5a0078_012-HFL.markers.yaml, hash: 'sha256:1d30f3570ed1c6acf266755b00dd75ad5347395c35c47f65e03b6f5a69944df1'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR5a0078_HFL_001-001a
+    span:
+    - body
+    - 0
+    - 4880
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR5a0078_HFL_002-001a
+    span:
+    - body
+    - 0
+    - 6483
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR5a0078_HFL_003-001a
+    span:
+    - body
+    - 0
+    - 6355
+  label: juan 003
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR5a0078_HFL_004-001a
+    span:
+    - body
+    - 0
+    - 7163
+  label: juan 004
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR5a0078_HFL_005-001a
+    span:
+    - body
+    - 0
+    - 7627
+  label: juan 005
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR5a0078_HFL_006-001a
+    span:
+    - body
+    - 0
+    - 5822
+  label: juan 006
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR5a0078_HFL_007-001a
+    span:
+    - body
+    - 0
+    - 6510
+  label: juan 007
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR5a0078_HFL_008-001a
+    span:
+    - body
+    - 0
+    - 6012
+  label: juan 008
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR5a0078_HFL_009-001a
+    span:
+    - body
+    - 0
+    - 5357
+  label: juan 009
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR5a0078_HFL_010-001a
+    span:
+    - body
+    - 0
+    - 6721
+  label: juan 010
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR5a0078_HFL_011-001a
+    span:
+    - body
+    - 0
+    - 5785
+  label: juan 011
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR5a0078_HFL_012-001a
+    span:
+    - body
+    - 0
+    - 5730
+  label: juan 012
+  type: section
+  level: 1
+hash: sha256:8a78145fba8c3335d40f13b465d7b7f9c6d1af535235f4af64b928b96bc84267
